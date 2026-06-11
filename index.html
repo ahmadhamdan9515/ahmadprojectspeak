@@ -92,7 +92,8 @@
 
   /* ===== ticker ===== */
   .ticker-shell { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin-top: 56px; overflow: hidden; }
-  .ticker { display: flex; gap: 64px; white-space: nowrap; padding: 13px 0; animation: scroll 36s linear infinite; width: max-content; }
+  .ticker { display: flex; white-space: nowrap; padding: 13px 0; animation: scroll 36s linear infinite; width: max-content; }
+  .ticker > span { margin-right: 64px; }
   .ticker span { font-size: 0.92rem; letter-spacing: 1.5px; color: var(--muted); font-weight: 600; }
   .ticker .up { color: var(--green); } .ticker .dn { color: var(--red); } .ticker .hl { color: var(--cyan); }
   @keyframes scroll { to { transform: translateX(-50%); } }
